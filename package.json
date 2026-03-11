@@ -1,0 +1,14 @@
+{
+  "name": "quickcart-nigeria",
+  "version": "2.0.0",
+  "description": "Nigeria's #1 deal finder & price comparison app",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "keywords": ["nigeria", "deals", "price-comparison"],
+  "license": "MIT"
+}
